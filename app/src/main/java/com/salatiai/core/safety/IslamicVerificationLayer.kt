@@ -56,17 +56,23 @@ class IslamicVerificationLayer(context: Context) {
         json.decodeFromString<List<T>>(raw)
     }.getOrDefault(emptyList())
 
+    private fun normalizeArabic(text: String): String = text
+        .replace(Regex("[\u064B-\u065F\u0670]"), "")
+        .replace('أ', 'ا').replace('إ', 'ا').replace('آ', 'ا')
+        .replace('ة', 'ه').replace('ى', 'ي')
+        .trim()
+
     fun verify(query: String): VerificationReport {
-        val q = query.trim()
+        val q = normalizeArabic(query)
         val refs = ArrayList<VerifiedReference>()
 
         for (item in kb) {
-            if (item.keywords.any { it.isNotBlank() && q.contains(it) }) {
+            if (item.keywords.any { kw -> kw.isNotBlank() && q.contains(normalizeArabic(kw)) }) {
                 refs.add(VerifiedReference(item.title, item.answer.take(260), item.sourceNote.ifBlank { "مرجع محلي موثّق" }))
             }
         }
-        if (q.contains("سورة")) {
-            surahs.firstOrNull { it.arabicName.isNotBlank() && q.contains(it.arabicName) }?.let { s ->
+        if (q.contains("سوره")) {
+            surahs.firstOrNull { it.arabicName.isNotBlank() && q.contains(normalizeArabic(it.arabicName)) }?.let { s ->
                 refs.add(
                     VerifiedReference(
                         "سورة ${s.arabicName}",
@@ -77,7 +83,7 @@ class IslamicVerificationLayer(context: Context) {
             }
         }
         if (q.contains("اسم الله") || q.contains("أسماء الله")) {
-            asma.firstOrNull { it.arabicName.length >= 3 && q.contains(it.arabicName) }?.let { a ->
+            asma.firstOrNull { it.arabicName.length >= 3 && q.contains(normalizeArabic(it.arabicName)) }?.let { a ->
                 refs.add(VerifiedReference("اسم الله الحسنى: ${a.arabicName}", a.meaningArabic, "دليل أسماء الله الحسنى الموثّق"))
             }
         }

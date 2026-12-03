@@ -275,8 +275,9 @@ class SalatiTransformerEngine(private val context: Context) {
             var ttft = 0L
             for (step in 0 until sampling.maxNewTokens) {
                 if (cancelFlag.get() || pos >= cfg.max_seq_len) break
-                val nextId = sampleNextToken(logits, generated, sampling, rng)
-                if (nextId == tok.eosId || nextId == tok.padId) break
+                val allowEos = generated.size >= 8
+                val nextId = sampleNextToken(logits, generated, sampling, rng, tok.eosId, allowEos)
+                if (allowEos && (nextId == tok.eosId || nextId == tok.padId)) break
                 if (generated.isEmpty()) ttft = (System.currentTimeMillis() - startMs).coerceAtLeast(1L)
                 generated.add(nextId)
                 onPartialText(tok.decode(generated, skipSpecialTokens = true))
@@ -431,8 +432,24 @@ class SalatiTransformerEngine(private val context: Context) {
         return out
     }
 
-    private fun sampleNextToken(logits: FloatArray, generated: List<Int>, cfg: SamplingConfig, rng: Random): Int {
-        val scores = DoubleArray(logits.size) { logits[it].toDouble() }
+    private fun sampleNextToken(
+        logits: FloatArray,
+        generated: List<Int>,
+        cfg: SamplingConfig,
+        rng: Random,
+        eosId: Int = 3,
+        allowEos: Boolean = true
+    ): Int {
+        val scores = DoubleArray(logits.size) { i ->
+            val v = logits[i].toDouble()
+            if (v.isFinite()) v else -1e9
+        }
+        // Mask out special control tokens (0..7), allowing eosId only after min tokens
+        for (sp in 0..7) {
+            if (sp < scores.size && !(allowEos && sp == eosId)) {
+                scores[sp] = -1e9
+            }
+        }
         if (cfg.repetitionPenalty != 1.0f && generated.isNotEmpty()) {
             for (tid in generated.takeLast(32).toSet()) {
                 if (tid in scores.indices) {

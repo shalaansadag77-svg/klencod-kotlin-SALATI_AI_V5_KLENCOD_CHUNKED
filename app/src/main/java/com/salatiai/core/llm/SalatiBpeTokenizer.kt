@@ -116,7 +116,9 @@ class SalatiBpeTokenizer private constructor(
         val bytes = chunk.toByteArray(Charsets.UTF_8)
         var syms = ArrayList<String>(bytes.size)
         for (b in bytes) {
-            syms.add(String.format("b%02x", b.toInt() and 0xFF))
+            val v = b.toInt() and 0xFF
+            val hex = "0123456789abcdef"
+            syms.add("b${hex[v ushr 4]}${hex[v and 0x0F]}")
         }
         while (syms.size >= 2) {
             var bestRank = Int.MAX_VALUE

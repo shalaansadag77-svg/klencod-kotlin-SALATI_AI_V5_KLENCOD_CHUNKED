@@ -400,7 +400,7 @@ private fun ModelCenterTab(viewModel: SalatiAiViewModel) {
                 Text("التحميل والاستيراد (.saim)", fontWeight = FontWeight.Bold, color = NavyDeep)
                 Text(statusMsg, style = MaterialTheme.typography.bodySmall, color = Color(0xFF475569))
                 Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                    Button(onClick = { viewModel.loadModel() }, colors = ButtonDefaults.buttonColors(containerColor = EmeraldPrimary)) { Text("تحميل v2.1") }
+                    Button(onClick = { viewModel.loadModel() }, colors = ButtonDefaults.buttonColors(containerColor = EmeraldPrimary)) { Text("تحميل v5.0") }
                     OutlinedButton(onClick = { viewModel.unloadModel() }) { Text("تفريغ") }
                 }
                 OutlinedButton(onClick = { saimPicker.launch(arrayOf("*/*")) }, modifier = Modifier.fillMaxWidth()) {
@@ -423,7 +423,7 @@ private fun ModelCenterTab(viewModel: SalatiAiViewModel) {
 
         Surface(shape = RoundedCornerShape(16.dp), color = Color.White, modifier = Modifier.fillMaxWidth()) {
             Column(modifier = Modifier.padding(14.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
-                Text("معمارية v2.1 ونتائج التدريب الحقيقية", fontWeight = FontWeight.Bold, color = NavyDeep)
+                Text("معمارية v5.0 ونتائج التدريب الحقيقية", fontWeight = FontWeight.Bold, color = NavyDeep)
                 InfoRow("المعمارية", "GQA (${m.heads}Q/${m.kvHeads}KV) + RoPE + SwiGLU + Weight Tying")
                 InfoRow("عدد المعلمات", "${m.parameterCount}")
                 InfoRow("حجم المفردات (BPE v2)", "${m.vocabSize} رمز")
