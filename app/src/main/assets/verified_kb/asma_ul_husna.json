@@ -1,0 +1,596 @@
+[
+  {
+    "number": 1,
+    "arabicName": "الله",
+    "transliteration": "Allah",
+    "meaningArabic": "الاسم الأعظم الدال على الذات الإلهية الجامعة لصفات الكمال"
+  },
+  {
+    "number": 2,
+    "arabicName": "الرحمن",
+    "transliteration": "Ar-Rahman",
+    "meaningArabic": "ذو الرحمة الواسعة التي شملت جميع الخلائق"
+  },
+  {
+    "number": 3,
+    "arabicName": "الرحيم",
+    "transliteration": "Ar-Rahim",
+    "meaningArabic": "الموصل رحمته الخاصة لعباده المؤمنين"
+  },
+  {
+    "number": 4,
+    "arabicName": "الملك",
+    "transliteration": "Al-Malik",
+    "meaningArabic": "المتصرف في ملكه كيف يشاء دون شريك"
+  },
+  {
+    "number": 5,
+    "arabicName": "القدوس",
+    "transliteration": "Al-Quddus",
+    "meaningArabic": "المنزه عن كل نقص وعيب"
+  },
+  {
+    "number": 6,
+    "arabicName": "السلام",
+    "transliteration": "As-Salam",
+    "meaningArabic": "السالم من كل عيب ومانح السلام والأمان"
+  },
+  {
+    "number": 7,
+    "arabicName": "المؤمن",
+    "transliteration": "Al-Mu'min",
+    "meaningArabic": "الذي يصدق عباده ويؤمّنهم من الخوف"
+  },
+  {
+    "number": 8,
+    "arabicName": "المهيمن",
+    "transliteration": "Al-Muhaymin",
+    "meaningArabic": "الرقيب الحافظ الشاهد على كل شيء"
+  },
+  {
+    "number": 9,
+    "arabicName": "العزيز",
+    "transliteration": "Al-Aziz",
+    "meaningArabic": "الغالب القوي الذي لا يُقهر"
+  },
+  {
+    "number": 10,
+    "arabicName": "الجبار",
+    "transliteration": "Al-Jabbar",
+    "meaningArabic": "جابر المنكسرين والقاهر فوق عباده"
+  },
+  {
+    "number": 11,
+    "arabicName": "المتكبر",
+    "transliteration": "Al-Mutakabbir",
+    "meaningArabic": "المتعالي عن صفات الخلق والنقص"
+  },
+  {
+    "number": 12,
+    "arabicName": "الخالق",
+    "transliteration": "Al-Khaliq",
+    "meaningArabic": "المبدع للمخلوقات على غير مثال سابق"
+  },
+  {
+    "number": 13,
+    "arabicName": "البارئ",
+    "transliteration": "Al-Bari'",
+    "meaningArabic": "الموجد للخلائق المميز بينها"
+  },
+  {
+    "number": 14,
+    "arabicName": "المصور",
+    "transliteration": "Al-Musawwir",
+    "meaningArabic": "الذي صوّر المخلوقات وأحسن صورها"
+  },
+  {
+    "number": 15,
+    "arabicName": "الغفار",
+    "transliteration": "Al-Ghaffar",
+    "meaningArabic": "كثير المغفرة والستر لذنوب عباده"
+  },
+  {
+    "number": 16,
+    "arabicName": "القهار",
+    "transliteration": "Al-Qahhar",
+    "meaningArabic": "الغالب لكل شيء والخاضع له كل مخلوق"
+  },
+  {
+    "number": 17,
+    "arabicName": "الوهاب",
+    "transliteration": "Al-Wahhab",
+    "meaningArabic": "كثير العطاء والهبات بغير عوض"
+  },
+  {
+    "number": 18,
+    "arabicName": "الرزاق",
+    "transliteration": "Ar-Razzaq",
+    "meaningArabic": "المتكفل بأرزاق جميع المخلوقات"
+  },
+  {
+    "number": 19,
+    "arabicName": "الفتاح",
+    "transliteration": "Al-Fattah",
+    "meaningArabic": "الذي يفتح أبواب الرحمة والرزق والنصر"
+  },
+  {
+    "number": 20,
+    "arabicName": "العليم",
+    "transliteration": "Al-Alim",
+    "meaningArabic": "المحيط علمه بكل ما ظهر وما بطن"
+  },
+  {
+    "number": 21,
+    "arabicName": "القابض",
+    "transliteration": "Al-Qabid",
+    "meaningArabic": "الذي يقبض الرزق والأرواح بحكمته"
+  },
+  {
+    "number": 22,
+    "arabicName": "الباسط",
+    "transliteration": "Al-Basit",
+    "meaningArabic": "الذي يوسع الرزق والرحمة لمن يشاء"
+  },
+  {
+    "number": 23,
+    "arabicName": "الخافض",
+    "transliteration": "Al-Khafid",
+    "meaningArabic": "الذي يخفض الجبارين والمتكبرين"
+  },
+  {
+    "number": 24,
+    "arabicName": "الرافع",
+    "transliteration": "Ar-Rafi'",
+    "meaningArabic": "الذي يرفع أولياءه وأهل الطاعة والعلم"
+  },
+  {
+    "number": 25,
+    "arabicName": "المعز",
+    "transliteration": "Al-Mu'izz",
+    "meaningArabic": "مانح العزة والقوة لمن يشاء"
+  },
+  {
+    "number": 26,
+    "arabicName": "المذل",
+    "transliteration": "Al-Mudhill",
+    "meaningArabic": "الذي يذل من استكبر وعاند الحق"
+  },
+  {
+    "number": 27,
+    "arabicName": "السميع",
+    "transliteration": "As-Sami'",
+    "meaningArabic": "الذي يسمع جميع الأصوات في السر والعلن"
+  },
+  {
+    "number": 28,
+    "arabicName": "البصير",
+    "transliteration": "Al-Basir",
+    "meaningArabic": "الذي يرى كل شيء مهما دقّ أو خفي"
+  },
+  {
+    "number": 29,
+    "arabicName": "الحكم",
+    "transliteration": "Al-Hakam",
+    "meaningArabic": "الحاكم العدل الذي لا راد لقضائه"
+  },
+  {
+    "number": 30,
+    "arabicName": "العدل",
+    "transliteration": "Al-Adl",
+    "meaningArabic": "المنزه عن الظلم المتصف بالعدل المطلق"
+  },
+  {
+    "number": 31,
+    "arabicName": "اللطيف",
+    "transliteration": "Al-Latif",
+    "meaningArabic": "البر بعباده والخبير بدقائق الأمور"
+  },
+  {
+    "number": 32,
+    "arabicName": "الخبير",
+    "transliteration": "Al-Khabir",
+    "meaningArabic": "العالم ببواطن الأشياء وحقائقها"
+  },
+  {
+    "number": 33,
+    "arabicName": "الحليم",
+    "transliteration": "Al-Halim",
+    "meaningArabic": "الذي لا يعجل بالعقوبة مع قدرته"
+  },
+  {
+    "number": 34,
+    "arabicName": "العظيم",
+    "transliteration": "Al-Azim",
+    "meaningArabic": "ذو العظمة والجلال الذي لا يُدرك كنهه"
+  },
+  {
+    "number": 35,
+    "arabicName": "الغفور",
+    "transliteration": "Al-Ghafur",
+    "meaningArabic": "الواسع المغفرة لعباده التائبين"
+  },
+  {
+    "number": 36,
+    "arabicName": "الشكور",
+    "transliteration": "Ash-Shakur",
+    "meaningArabic": "الذي يجازي على العمل القليل بالثواب الجزيل"
+  },
+  {
+    "number": 37,
+    "arabicName": "العلي",
+    "transliteration": "Al-Aliyy",
+    "meaningArabic": "المتعالي فوق خلقه بذاته وقدره"
+  },
+  {
+    "number": 38,
+    "arabicName": "الكبير",
+    "transliteration": "Al-Kabir",
+    "meaningArabic": "الأكبر من كل شيء في عظمته وكبريائه"
+  },
+  {
+    "number": 39,
+    "arabicName": "الحفيظ",
+    "transliteration": "Al-Hafiz",
+    "meaningArabic": "الحافظ لعباده والكون من الزوال"
+  },
+  {
+    "number": 40,
+    "arabicName": "المقيت",
+    "transliteration": "Al-Muqit",
+    "meaningArabic": "الذي يوصل الأقوات لكل مخلوق"
+  },
+  {
+    "number": 41,
+    "arabicName": "الحسيب",
+    "transliteration": "Al-Hasib",
+    "meaningArabic": "الكافي لعباده والمحاسب لهم بعدله"
+  },
+  {
+    "number": 42,
+    "arabicName": "الجليل",
+    "transliteration": "Al-Jalil",
+    "meaningArabic": "ذو الجلال والهيبة والكمال"
+  },
+  {
+    "number": 43,
+    "arabicName": "الكريم",
+    "transliteration": "Al-Karim",
+    "meaningArabic": "كثير الخير والعطاء بلا حدود"
+  },
+  {
+    "number": 44,
+    "arabicName": "الرقيب",
+    "transliteration": "Ar-Raqib",
+    "meaningArabic": "المطلع على كل حركة ونية"
+  },
+  {
+    "number": 45,
+    "arabicName": "المجيب",
+    "transliteration": "Al-Mujib",
+    "meaningArabic": "الذي يجيب دعاء من دعاه"
+  },
+  {
+    "number": 46,
+    "arabicName": "الواسع",
+    "transliteration": "Al-Wasi'",
+    "meaningArabic": "الواسع علمه ورحمته ورزقه"
+  },
+  {
+    "number": 47,
+    "arabicName": "الحكيم",
+    "transliteration": "Al-Hakim",
+    "meaningArabic": "الذي يضع كل شيء في موضعه بحكمة"
+  },
+  {
+    "number": 48,
+    "arabicName": "الودود",
+    "transliteration": "Al-Wadud",
+    "meaningArabic": "المحب لعباده الصالحين والمحبوب في قلوبهم"
+  },
+  {
+    "number": 49,
+    "arabicName": "المجيد",
+    "transliteration": "Al-Majid",
+    "meaningArabic": "ذو المجد والشرف والكمال العظيم"
+  },
+  {
+    "number": 50,
+    "arabicName": "الباعث",
+    "transliteration": "Al-Ba'ith",
+    "meaningArabic": "باعث الخلق يوم القيامة للحساب"
+  },
+  {
+    "number": 51,
+    "arabicName": "الشهيد",
+    "transliteration": "Ash-Shahid",
+    "meaningArabic": "الشاهد الحاضر الذي لا يغيب عنه شيء"
+  },
+  {
+    "number": 52,
+    "arabicName": "الحق",
+    "transliteration": "Al-Haqq",
+    "meaningArabic": "الثابت وجوده والصدق قوله ووعده"
+  },
+  {
+    "number": 53,
+    "arabicName": "الوكيل",
+    "transliteration": "Al-Wakil",
+    "meaningArabic": "المتكفل بأمور عباده المتوكلين عليه"
+  },
+  {
+    "number": 54,
+    "arabicName": "القوي",
+    "transliteration": "Al-Qawiyy",
+    "meaningArabic": "ذو القوة التامة التي لا يعتريها ضعف"
+  },
+  {
+    "number": 55,
+    "arabicName": "المتين",
+    "transliteration": "Al-Matin",
+    "meaningArabic": "شديد القوة والثبات"
+  },
+  {
+    "number": 56,
+    "arabicName": "الولي",
+    "transliteration": "Al-Waliyy",
+    "meaningArabic": "الناصر والمعين والمحب لعباده المؤمنين"
+  },
+  {
+    "number": 57,
+    "arabicName": "الحميد",
+    "transliteration": "Al-Hamid",
+    "meaningArabic": "المستحق لكل حمد وثناء على كل حال"
+  },
+  {
+    "number": 58,
+    "arabicName": "المحصي",
+    "transliteration": "Al-Muhsi",
+    "meaningArabic": "الذي أحصى كل شيء عدداً وعلماً"
+  },
+  {
+    "number": 59,
+    "arabicName": "المبدئ",
+    "transliteration": "Al-Mubdi'",
+    "meaningArabic": "الذي بدأ خلق الأشياء من العدم"
+  },
+  {
+    "number": 60,
+    "arabicName": "المعيد",
+    "transliteration": "Al-Mu'id",
+    "meaningArabic": "الذي يعيد الخلق بعد الموت"
+  },
+  {
+    "number": 61,
+    "arabicName": "المحيي",
+    "transliteration": "Al-Muhyi",
+    "meaningArabic": "واهب الحياة لمن يشاء"
+  },
+  {
+    "number": 62,
+    "arabicName": "المميت",
+    "transliteration": "Al-Mumit",
+    "meaningArabic": "الذي يقدر الموت على كل حي"
+  },
+  {
+    "number": 63,
+    "arabicName": "الحي",
+    "transliteration": "Al-Hayy",
+    "meaningArabic": "الباقي بحياة أزلية أبدية لا تزول"
+  },
+  {
+    "number": 64,
+    "arabicName": "القيوم",
+    "transliteration": "Al-Qayyum",
+    "meaningArabic": "القائم بنفسه والمقيم لشؤون خلقه"
+  },
+  {
+    "number": 65,
+    "arabicName": "الواجد",
+    "transliteration": "Al-Wajid",
+    "meaningArabic": "الغني الذي لا يفتقر إلى شيء"
+  },
+  {
+    "number": 66,
+    "arabicName": "الماجد",
+    "transliteration": "Al-Majid",
+    "meaningArabic": "ذو المجد والكرم والفضل الواسع"
+  },
+  {
+    "number": 67,
+    "arabicName": "الواحد",
+    "transliteration": "Al-Wahid",
+    "meaningArabic": "المنفرد بالألوهية والربوبية لا شريك له"
+  },
+  {
+    "number": 68,
+    "arabicName": "الأحد",
+    "transliteration": "Al-Ahad",
+    "meaningArabic": "الفرد الصمد الذي لا مثيل له"
+  },
+  {
+    "number": 69,
+    "arabicName": "الصمد",
+    "transliteration": "As-Samad",
+    "meaningArabic": "المقصود في جميع الحوائج والغني عن كل شيء"
+  },
+  {
+    "number": 70,
+    "arabicName": "القادر",
+    "transliteration": "Al-Qadir",
+    "meaningArabic": "ذو القدرة الكاملة على كل شيء"
+  },
+  {
+    "number": 71,
+    "arabicName": "المقتدر",
+    "transliteration": "Al-Muqtadir",
+    "meaningArabic": "البالغ في القدرة والتمكن"
+  },
+  {
+    "number": 72,
+    "arabicName": "المقدم",
+    "transliteration": "Al-Muqaddim",
+    "meaningArabic": "الذي يقدم ما يشاء بحكمته"
+  },
+  {
+    "number": 73,
+    "arabicName": "المؤخر",
+    "transliteration": "Al-Mu'akhkhir",
+    "meaningArabic": "الذي يؤخر ما يشاء بحكمته"
+  },
+  {
+    "number": 74,
+    "arabicName": "الأول",
+    "transliteration": "Al-Awwal",
+    "meaningArabic": "الذي ليس قبله شيء"
+  },
+  {
+    "number": 75,
+    "arabicName": "الآخر",
+    "transliteration": "Al-Akhir",
+    "meaningArabic": "الذي ليس بعده شيء"
+  },
+  {
+    "number": 76,
+    "arabicName": "الظاهر",
+    "transliteration": "Az-Zahir",
+    "meaningArabic": "العالي فوق كل شيء والظاهر بآياته"
+  },
+  {
+    "number": 77,
+    "arabicName": "الباطن",
+    "transliteration": "Al-Batin",
+    "meaningArabic": "القريب العالم بالخفايا الذي لا تدركه الأبصار"
+  },
+  {
+    "number": 78,
+    "arabicName": "الوالي",
+    "transliteration": "Al-Wali",
+    "meaningArabic": "المالك المتصرف في شؤون الكون"
+  },
+  {
+    "number": 79,
+    "arabicName": "المتعالي",
+    "transliteration": "Al-Muta'ali",
+    "meaningArabic": "المنزه عن صفات المخلوقين"
+  },
+  {
+    "number": 80,
+    "arabicName": "البر",
+    "transliteration": "Al-Barr",
+    "meaningArabic": "كثير الإحسان واللطف بعباده"
+  },
+  {
+    "number": 81,
+    "arabicName": "التواب",
+    "transliteration": "At-Tawwab",
+    "meaningArabic": "الذي يوفق للتوبة ويقبلها من عباده"
+  },
+  {
+    "number": 82,
+    "arabicName": "المنتقم",
+    "transliteration": "Al-Muntaqim",
+    "meaningArabic": "الذي يعاقب الظالمين والمجرمين بعدله"
+  },
+  {
+    "number": 83,
+    "arabicName": "العفو",
+    "transliteration": "Al-Afuww",
+    "meaningArabic": "الذي يمحو الذنوب ويتجاوز عنها"
+  },
+  {
+    "number": 84,
+    "arabicName": "الرؤوف",
+    "transliteration": "Ar-Ra'uf",
+    "meaningArabic": "شديد الرحمة والرأفة بعباده"
+  },
+  {
+    "number": 85,
+    "arabicName": "مالك الملك",
+    "transliteration": "Malik-ul-Mulk",
+    "meaningArabic": "المالك الحقيقي لكل ما في السماوات والأرض"
+  },
+  {
+    "number": 86,
+    "arabicName": "ذو الجلال والإكرام",
+    "transliteration": "Dhul-Jalali wal-Ikram",
+    "meaningArabic": "المستحق للتعظيم ومانح الفضل والإكرام"
+  },
+  {
+    "number": 87,
+    "arabicName": "المقسط",
+    "transliteration": "Al-Muqsit",
+    "meaningArabic": "العادل المنصف للمظلوم من الظالم"
+  },
+  {
+    "number": 88,
+    "arabicName": "الجامع",
+    "transliteration": "Al-Jami'",
+    "meaningArabic": "الذي يجمع الخلائق ليوم لا ريب فيه"
+  },
+  {
+    "number": 89,
+    "arabicName": "الغني",
+    "transliteration": "Al-Ghaniyy",
+    "meaningArabic": "المستغني عن كل ما سواه"
+  },
+  {
+    "number": 90,
+    "arabicName": "المغني",
+    "transliteration": "Al-Mughni",
+    "meaningArabic": "الذي يغني من يشاء من عباده"
+  },
+  {
+    "number": 91,
+    "arabicName": "المانع",
+    "transliteration": "Al-Mani'",
+    "meaningArabic": "الذي يمنع الضرر ويحمي من يشاء"
+  },
+  {
+    "number": 92,
+    "arabicName": "الضار",
+    "transliteration": "Ad-Darr",
+    "meaningArabic": "الذي يقدر الضر والابتلاء بحكمته"
+  },
+  {
+    "number": 93,
+    "arabicName": "النافع",
+    "transliteration": "An-Nafi'",
+    "meaningArabic": "الذي يوصل النفع والخير لمن يشاء"
+  },
+  {
+    "number": 94,
+    "arabicName": "النور",
+    "transliteration": "An-Nur",
+    "meaningArabic": "هادي السماوات والأرض ومنور القلوب"
+  },
+  {
+    "number": 95,
+    "arabicName": "الهادي",
+    "transliteration": "Al-Hadi",
+    "meaningArabic": "المرشد لعباده إلى طريق الحق"
+  },
+  {
+    "number": 96,
+    "arabicName": "البديع",
+    "transliteration": "Al-Badi'",
+    "meaningArabic": "المبدع للكون بأعظم إتقان دون مثال سابق"
+  },
+  {
+    "number": 97,
+    "arabicName": "الباقي",
+    "transliteration": "Al-Baqi",
+    "meaningArabic": "الدائم وجوده الذي لا يفنى"
+  },
+  {
+    "number": 98,
+    "arabicName": "الوارث",
+    "transliteration": "Al-Warith",
+    "meaningArabic": "الباقي بعد فناء الخلق جميعاً"
+  },
+  {
+    "number": 99,
+    "arabicName": "الرشيد",
+    "transliteration": "Ar-Rashid",
+    "meaningArabic": "المرشد للصواب والبالغ في حكمته"
+  }
+]

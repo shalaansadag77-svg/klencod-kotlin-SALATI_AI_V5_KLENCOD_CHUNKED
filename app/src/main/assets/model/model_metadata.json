@@ -1,0 +1,30 @@
+{
+  "modelName": "SALATI-AI-1.9M-GQA-v5.0",
+  "version": "5.0.0",
+  "parameterCount": 1869504,
+  "vocabSize": 1536,
+  "layers": 4,
+  "heads": 6,
+  "kvHeads": 2,
+  "dModel": 192,
+  "dFf": 512,
+  "maxSeqLen": 160,
+  "tieEmbeddings": true,
+  "quantization": "INT8 per-tensor (2D weights) + FP32 (RMSNorm)",
+  "saimSizeKb": 1835.87,
+  "totalTrainingSteps": 420,
+  "initialValLoss": 7.3149,
+  "bestValLoss": 3.8278,
+  "testLossSft": 3.5416,
+  "kvCacheSpeedupX": 2.83,
+  "hardware": "Pure NumPy From-Scratch Engine (2 CPU cores, no GPU)",
+  "datasetPretrainDocs": 301,
+  "datasetSftPairs": 125,
+  "datasetTotalChars": 61288,
+  "datasetNote": "Offline sandbox without internet access. Built strictly from verified local Islamic assets + expanded curated Arabic grammar, reasoning, Usul al-Fiqh, Hadith sciences, and conversational alignment curriculum. External multi-GB downloads were NOT performed and remain pending for GPU scaling via external_sources.py.",
+  "limitations": [
+    "1.87M parameters trained on 61.3K local characters (offline CPU sandbox). Data-starved relative to Chinchilla scaling (~37M tokens needed).",
+    "Genuinely demonstrates GQA, Weight Tying, Assistant-Only Masked SFT, and 2.83x KV-Cache speedup, NOT ChatGPT-level fluency.",
+    "Verified local Islamic references are strictly separated from neural generation."
+  ]
+}
